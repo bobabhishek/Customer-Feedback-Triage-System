@@ -1,0 +1,62 @@
+[
+  {
+    "feedback": "The app is good but sometimes it freezes on startup",
+    "baseline_output": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "Default question handling"
+    },
+    "llm_output": {
+      "category": "Complaint",
+      "urgency": "Medium",
+      "action": "Respond",
+      "reasoning": "The customer is reporting a recurring issue (app freezing on startup), which affects usability but does not indicate a complete failure or critical error. It requires acknowledgment and troubleshooting, but is not urgent enough to escalate immediately."
+    }
+  },
+  {
+    "feedback": "I really love the new UI, great work team",
+    "baseline_output": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "Positive feedback detected"
+    },
+    "llm_output": {
+      "category": "Praise",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "The feedback is positive and expresses satisfaction with the new UI. While it does not require urgent attention, acknowledging praise helps build customer loyalty."
+    }
+  },
+  {
+    "feedback": "",
+    "baseline_output": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "Default question handling"
+    },
+    "llm_output": {
+      "category": "Complaint",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "The feedback is empty, so there is no actionable content to address or respond to."
+    }
+  },
+  {
+    "feedback": "",
+    "baseline_output": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Respond",
+      "reasoning": "Default question handling"
+    },
+    "llm_output": {
+      "category": "Question",
+      "urgency": "Low",
+      "action": "Ignore",
+      "reasoning": "The feedback is empty, so there is no content to classify or respond to."
+    }
+  }
+]
